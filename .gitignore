@@ -1,0 +1,27 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+
+## VS
+.vs/
+*.rsuser
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+## Build results
+[Bb]uild[Ll]og.*
+*.log
+
+## NuGet
+**/packages/
+*.nupkg
+
+## Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Rr]esults/
